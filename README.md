@@ -31,7 +31,7 @@ You can also build the app from the repository root with:
 
 ```bash
 ./gradlew assembleDebug
-``
+```
 
 The debug APK is written to `app/build/outputs/apk/debug/`.
 
